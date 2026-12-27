@@ -4,7 +4,7 @@ import { useAppStore } from '@/lib/store'
 import { ALL_STREAMS } from '@/data/streams'
 import { getDaysToGATE, getStatus, getProgressColor, getLast7Days, cn } from '@/lib/utils'
 import Link from 'next/link'
-import { Flame, Target, BookOpen, TrendingUp, AlertTriangle, ArrowRight, Brain, CheckCircle2 } from 'lucide-react'
+import { Calculator, Flame, Target, BookOpen, TrendingUp, AlertTriangle, ArrowRight, Brain, CheckCircle2 } from 'lucide-react'
 
 export default function DashboardPage() {
   const {
@@ -203,6 +203,11 @@ export default function DashboardPage() {
                     <ArrowRight className="w-3.5 h-3.5 ml-auto opacity-0 group-hover:opacity-100 transition-opacity" />
                   </Link>
                 ))}
+                <a href="/mock-score.html" className="flex items-center gap-2.5 p-2.5 rounded-lg hover:bg-slate-800 transition-colors text-sm text-slate-400 hover:text-slate-200 group">
+                  <Calculator className="w-4 h-4" />
+                  Mock test calculator
+                  <ArrowRight className="w-3.5 h-3.5 ml-auto opacity-0 group-hover:opacity-100 transition-opacity" />
+                </a>
               </div>
             </div>
           </div>

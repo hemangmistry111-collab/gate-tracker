@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock test calculator · GATE Tracker</title>
+<link rel="stylesheet" href="mock-score/style.css">
+<script defer src="mock-score/scoring.js"></script>
+<script defer src="mock-score/ui.js"></script>
+</head>
+<body>
+<main>
+  <header><strong><span aria-hidden="true">◎</span> GATE Tracker</strong><small>GATE 2027</small></header>
+  <h1>Mock test calculator</h1>
+  <p>Enter the number of right and wrong answers. Leave skipped questions out.</p>
+  <noscript>Enable JavaScript to calculate marks.</noscript>
+  <div class="layout">
+    <section aria-label="Answer counts">
+      <div class="bar"><h2>Answer counts</h2><button id="example" type="button">Try example</button></div>
+      <table>
+        <thead><tr><th scope="col">Type</th><th scope="col">Marks</th><th scope="col">Right</th><th scope="col">Wrong</th></tr></thead>
+        <tbody id="counts"></tbody>
+      </table>
+      <div class="bar"><label for="target">Target marks</label>
+        <input id="target" type="number" inputmode="numeric" min="0" max="100" value="50" required>
+        <button id="reset" type="button">Reset</button>
+      </div>
+    </section>
+    <section class="summary" aria-label="Results">
+      <h2>Raw marks</h2>
+      <div class="total"><output id="score" aria-label="Raw marks">0.00</output> / 100</div>
+      <progress id="meter" max="100" value="0" aria-label="Marks earned after penalties, starting at zero"></progress>
+      <p role="status" id="gap"></p>
+      <dl>
+        <div><dt>Correct marks</dt><dd id="earned"></dd></div>
+        <div><dt>MCQ deduction</dt><dd id="penalty"></dd></div>
+        <div><dt>Unattempted marks</dt><dd id="unused"></dd></div>
+        <div><dt>Questions attempted</dt><dd id="attempted"></dd></div>
+        <div><dt>Accuracy</dt><dd id="accuracy"></dd></div>
+      </dl>
+    </section>
+  </div>
+  <footer>
+    <p>Each wrong MCQ costs one third of its marks. Wrong MSQ and NAT answers have no penalty. Count a partially correct MSQ as wrong.</p>
+    <p>This estimates raw marks on a 100-mark practice paper. It does not check the question mix, predict ranks or calculate a scaled GATE score.</p>
+    <a href="https://gate2027.iitm.ac.in/question_paper_pattern">Official marking rules ↗</a>
+  </footer>
+</main>
+</body></html>

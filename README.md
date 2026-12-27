@@ -10,6 +10,12 @@
 
 ---
 
+## Mock test calculator
+
+Open `/mock-score.html` from the home page or Dashboard → Quick Actions. For offline use, download the repository, extract it and open [public/mock-score.html](public/mock-score.html) in your browser. Keep the adjacent `mock-score` folder with it.
+
+Enter right and wrong counts for each question type and mark value to see raw marks, MCQ deductions, accuracy and the gap to your target. The calculator does not send or save your answers. See [the worked example and test instructions](CONTRIBUTING.md).
+
 ## ✨ Features
 
 | Feature | Description |
@@ -90,7 +96,7 @@ gate-tracker/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/gate-tracker.git
+git clone https://github.com/hemangmistry111-collab/gate-tracker.git
 cd gate-tracker
 
 # 2. Install dependencies
@@ -213,7 +219,7 @@ git push origin feature/your-feature
 
 ## 📄 License
 
-MIT License — free to use, modify and distribute.
+[MIT License](LICENSE) — free to use, modify and distribute.
 
 ---
 
