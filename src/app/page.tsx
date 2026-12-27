@@ -67,6 +67,9 @@ export default function HomePage() {
               Browse Streams
             </a>
           </div>
+          <a href="/mock-score.html" className="inline-block mt-5 text-sm text-violet-300 hover:underline">
+            Calculate mock test marks without signing in →
+          </a>
         </div>
       </div>
 
